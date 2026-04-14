@@ -6,6 +6,11 @@
 De FCP hoort gemiddeld onder 1.8 seconden en dat is hier.
 > First Contentful Paint (FCP) measures the time from when the user first navigated to the page to when any part of the page's content is rendered on the screen. For this metric, "content" refers to text, images (including background images), <svg> elements, or non-white <canvas> elements.
 
+### Largest Contentful Paint
+
+What is LCP?
+LCP reports the render time of the largest [image, text block, or video](https://web.dev/articles/lcp#what-elements-are-considered) visible in the viewport, relative to when the user first navigated to the page.
+
 
 ### Reduce Javascript execution time 🔺
 Google raadt aan om onder de 2 seconden te zitten als het gaat over hoelang de browser bezig is met het verwerken van de JavaScript-bestanden. 
