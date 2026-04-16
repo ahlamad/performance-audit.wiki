@@ -64,3 +64,50 @@ De viewport is correct geschaald voor op mobiel. Als dit niet zo was dan krijgt 
 
 # Lighthouse Performance Desktop:
 <img width="806" height="725" alt="Screenshot 2026-04-14 at 16 34 33" src="https://github.com/user-attachments/assets/859491c1-2f96-47e4-87f5-4fd953e025b0" />
+
+
+## Overeenkomsten 🟢
+1. Goede optimalisaties
+
+CSS en JavaScript zijn in beide gevallen geminimaliseerd
+
+2. Geen layout shifts
+
+Op beide platformen zijn geen significante layoutverschuivingen gedetecteerd
+Dit betekent een goede [CLS-score](https://web.dev/articles/cls)
+
+3. Snelle document request latency
+
+De initiële HTML-request is zowel op mobile als desktop snel
+Dit zorgt ervoor dat de pagina snel kan beginnen met renderen
+
+4. Goede viewport-instellingen
+
+De viewport is correct ingesteld
+De website schaalt goed op verschillende schermformaten
+
+## Verschillen 🔺
+1. Performance-impact is groter op mobile
+
+Mobile apparaten hebben vaak tragere netwerken. Hierdoor zijn problemen zoals JavaScript-verwerking en laadtijden kritischer
+
+2. JavaScript performance
+
+Op desktop is duidelijk zichtbaar dat:
+JavaScript execution time te hoog is, er wordt veel ongebruikte JavaScript wordt geladen
+Op mobile is dit minder zichtbaar als probleem
+
+3. Main-thread work
+
+Desktop laat zware main-thread taken zien (±3.3s)
+Dit beïnvloedt interactiviteit, maar is op desktop minder merkbaar door snellere CPU’s
+
+4. Payload
+
+Desktop test laat een zeer grote totale payload zien (±28 MB)
+Dit is vooral problematisch op mobile netwerken. Mobile gebruikers ervaren hierdoor relatief meer vertraging.
+
+5. Afbeeldingen (dimensions)
+
+Probleem met ontbrekende width/height komt vooral terug in desktop diagnostics
+Dit kan indirect ook mobile beïnvloeden via layout shifts
