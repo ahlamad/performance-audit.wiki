@@ -11,6 +11,16 @@ De FCP hoort gemiddeld onder 1.8 seconden en dat is hier.
 What is LCP?
 LCP reports the render time of the largest [image, text block, or video](https://web.dev/articles/lcp#what-elements-are-considered) visible in the viewport, relative to when the user first navigated to the page.
 
+---
+
+### Ezelsbruggetje
+* FCP = eerste iets zichtbaar
+* LCP = grootste ding zichtbaar
+* TBT = hoe lang de pagina niet reageerde
+* CLS = hoeveel dingen verschoven
+* CPU = de rekenkracht van het apparaat
+
+---
 
 ### Reduce Javascript execution time 🔺
 Google raadt aan om onder de 2 seconden te zitten als het gaat over hoelang de browser bezig is met het verwerken van de JavaScript-bestanden. 
