@@ -111,3 +111,15 @@ Dit is vooral problematisch op mobile netwerken. Mobile gebruikers ervaren hierd
 
 Probleem met ontbrekende width/height komt vooral terug in desktop diagnostics
 Dit kan indirect ook mobile beïnvloeden via layout shifts
+
+
+# Pagespeed Insights
+## Klik op foto voor de test Mobile
+
+[<img width="1035" height="806" alt="Screenshot 2026-04-17 at 00 28 30" src="https://github.com/user-attachments/assets/11fe0f42-8a49-4b20-ae5e-ec55b8d75f7d" />](https://pagespeed.web.dev/analysis/https-merrachi-com/54qs0iqk1c?form_factor=mobile)
+
+
+## Klik op foto voor de test Desktop
+
+[<img width="1033" height="810" alt="Screenshot 2026-04-17 at 00 34 22" src="https://github.com/user-attachments/assets/5dbb32d5-93f0-47af-8a19-3b17bc2ac3c7" />](https://pagespeed.web.dev/analysis/https-merrachi-com/54qs0iqk1c?form_factor=desktop)
+
