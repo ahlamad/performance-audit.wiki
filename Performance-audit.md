@@ -123,3 +123,6 @@ Dit kan indirect ook mobile beïnvloeden via layout shifts
 
 [<img width="1033" height="810" alt="Screenshot 2026-04-17 at 00 34 22" src="https://github.com/user-attachments/assets/5dbb32d5-93f0-47af-8a19-3b17bc2ac3c7" />](https://pagespeed.web.dev/analysis/https-merrachi-com/54qs0iqk1c?form_factor=desktop)
 
+# [WebPageTest](https://portal.catchpoint.com/ui/Symphony/InstantTest/Webpage/964753/Details?t=wf)
+<img width="1368" height="739" alt="Screenshot 2026-04-17 at 00 42 41" src="https://github.com/user-attachments/assets/1df4a380-d532-467d-9bf0-83edad62c877" />
+<img width="1359" height="728" alt="Screenshot 2026-04-17 at 00 42 57" src="https://github.com/user-attachments/assets/36809a2f-1cb3-4aae-b937-6a59a7bc1e1a" />
