@@ -40,5 +40,27 @@ Afbeeldingen hebben een expliciete wijdte en lengte nodig, zodat de pagina tijde
 **Bron: https://web.dev/articles/optimize-cls?utm_source=lighthouse&utm_medium=devtools#images_without_dimensions**
 
 
+## Passed audits
+### Layout shifts 🟢
+Er zijn geen layoutverschuivingen gedetecteerd tijdens het laden van de pagina. Dit kan gebeuren tijdens het veranderen van lettertype als de pagina aan het laden is.
+
+### Document request latency 🟢
+> De initiële documentaanvraag voor de pagina is het belangrijkst, omdat alle netwerkaanvragen en pagina-inhoud hiervan afhankelijk zijn. Het optimaliseren van de initiële documentaanvraag verbetert de prestaties. [bron](https://developer.chrome.com/docs/performance/insights/document-latency?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+
+De initiële HTML-aanvraag wordt snel verwerkt, dit is belangrijk voor mobiel, omdat de serverresponse sneller reageert en daarbij de pagina dan sneller begint met renderen.
+
+### Minify CSS en JS. 🟢
+Volgens de test zijn de CSS en Js bestanden toch wel opgeschoond. Onnodige code is genest of weggehaald 
+
+[Bron
+](https://developer.chrome.com/docs/lighthouse/performance/unminified-css?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+
+
+### Optimize viewport 🟢
+De viewport is correct geschaald voor op mobiel. Als dit niet zo was dan krijgt de gebruiker moeite met leesbaahrheid en moet hij bijvoorbeeld inzoomen
+
+[bron
+](https://developer.chrome.com/docs/performance/insights/viewport?utm_source=lighthouse&utm_medium=devtools&hl=nl)
+
 # Lighthouse Performance Desktop:
 <img width="806" height="725" alt="Screenshot 2026-04-14 at 16 34 33" src="https://github.com/user-attachments/assets/859491c1-2f96-47e4-87f5-4fd953e025b0" />
